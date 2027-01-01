@@ -488,3 +488,24 @@ img {
     transform: scale(1.03);
     transition: transforrm 0.3s ease;
 }
+
+.contact-butn {
+     background:#25D366:
+     color:white;
+     padding:14px 30px;
+     border:none;
+     border-radius:30px;
+     font-size:16px;
+     font-weight:bold;
+     cursor:pointer;
+     transition:0.3s ease;
+ }
+
+.contact-btn:hover{
+     backgroung:#128c7e;
+     transform:translate Y(-3px);
+     box-shadow:0 5px 15px rgb(37,211,102,0.3);
+}
+     
+
+
