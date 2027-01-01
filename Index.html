@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TITI PRINTINGS & PACKAGE </title>
+
+    <link rel="stylesheet" href="Index.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="hero">
+
+        <div class="hero-content">
+            <div class="logo-box">
+                <img src="Images/logo.png" alt="Titi Printings Logo">
+            </div>
+
+            <div class="hero-text">
+                <h1>TITI PRINTINGS & PACKAGE</h1>
+
+                <p>Your Trusted Business Partner</p>
+                
+                <span>Quality Printing.Creative Design.Packaging</span>
+
+
+            </div>
+        </div>
+
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <h1>You are Welcome to TITI PRINTINGS & PACKAGE</h1>
+
+        <p>
+            Lookimg for high-quality printing services at affordabe prices?
+            Look no further! At TITI PRINTING AND PACKAGE,
+            we turn your ideas into reality with creativity,
+            quality and professional service        </p>
+
+        <ul>
+            <li>High-quality printing</li>
+            <li>Creative and attractive designs</li>
+            <li>Affordable prices</li>
+            <li>Professional customer service</li>
+            <li>Reliable and timely delivery</li>
+        </ul>
+
+        <button onclick="location.href='#products'">
+            Explore Our Products
+        </button>
+
+        <button onclick="location.href='#contact'">
+            Contact Us
+        </button>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section id="services-container">
+
+        <div id="services">
+
+            <h2>Our Services</h2>
+
+            <div class="service-container">
+
+                <div class="huduma">
+                    <h3>COMMERCIAL & BUSINESS PRINTING</h3>
+                    <p>
+                       <li>Providing professional printing services
+                        for business,companies,organizations,
+                        institutions and individuas. We help businesses
+                        create professional printed materials that support
+                        their daily operations,communications and brand identity.</li>.
+                    </p>
+                </div>
+
+                <div class="huduma">
+                    <h3>CUSTOM & PROMOTIONAL PRINTING</h3>
+                    <p>
+                       <li>Personalized printing and promtional materials
+                         for individuals,businesses and institutions and 
+                         special occassions.</li>.
+                    </p>
+                </div>
+
+                <div class="huduma">
+                    <h3>PACKING & BRANDING SOLUTIONS</h3>
+                    <p>
+                       <li>Helping on businesses present,indentify and promote
+                        their products through attractive packaging and
+                        branding solutions.</li>
+                       </li>.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+
+        <h2>Our Products</h2>
+
+        <!-- CATEGORY BUTTONS -->
+        <div class="category-buttons">
+
+            <button onclick="filterProducts('all')">
+                All Products
+            </button>
+
+            <button onclick="filterProducts('commercial & business printing')">
+                commercial & business printing
+            </button>
+
+            <button onclick="filterProducts('custom & promotional printing')">
+                custom & promotional printing
+            </button>
+
+            <button onclick="filterProducts('Packaging & branding solutions')">
+                Packaging & branding solutions
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT CONTAINER -->
+        <div class="product-container">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card" data-category="commercial & business printing">
+
+                <img src="images/business stickers.jpg" alt="commercial & business printing product">
+
+                <h3>Business stickers</h3>
+
+                <p>Customized stickers for product identification and promotion.</p>
+
+                <p>Price: Contact Us</p>
+
+                <a href="https://wa.me/255675391602"
+                   target="_blank">
+                    Order Now
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card" data-category="custom & promotional printing">
+
+                <img src="images/Invitation card.jpg" alt="custom & promotional printing product">
+
+                <h3>Invitation cards</h3>
+
+                <p>Beautifully designed cards for weedings,birthdays,graduations and other celebrations.</p>
+
+                <p>Price: Contact Us</p>
+
+                <a href="https://wa.me/255675391602"
+                   target="_blank">
+                    Order Now
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card" data-category="Packaging & branding solutions">
+
+                <img src="images/prroduct lables.jpg" alt="Packaging & branding solutions Product">
+
+                <h3>Product lables</h3>
+
+                <p>Customized lables containing product names,logos and other relevant information.</p>
+
+                <p>Price: Contact Us</p>
+
+                <a href="https://wa.me/255675391602"
+                   target="_blank">
+                    Order Now
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card" data-category="Packaging & branding solutions">
+
+                <img src="images/product packing.jpg" alt="Packaging & branding solutions Product">
+
+                <h3>Product packing</h3>
+
+                <p>Packing solutions for different types of products.</p>
+
+                <p>Price: Contact Us</p>
+
+                <a href="https://wa.me/255675391602"
+                   target="_blank">
+                    Order Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery">
+
+        <h2>Our Product Gallery</h2>
+
+        <button onclick="openGallery()">
+            View Gallery
+        </button>
+
+    </section>
+
+
+    <!-- GALLERY POPUP -->
+    <div class="gallery-overlay" id="galleryOverlay">
+
+        <div class="gallery-box">
+
+            <button class="close-btn" onclick="closeGallery()">
+                Close
+            </button>
+
+            <h2>Our Gallery</h2>
+
+            <div class="gallery-images">
+
+                <img src="images/business printing 1.jpg" alt="commercial & business printing">
+
+                <img src="images/business printing 2.jpg" alt="commercial & business printing">
+
+                <img src="images/business ptinting 3.jpg" alt="commercial & business printing">
+
+                <img src="images/business printing 4.jpg" alt="commercial & business printing">
+                 
+                <img src="images/promotional printing 1.jpg" alt="custom & promotional printing">
+
+                <img src="images/promotional printing 2.jpg" alt="custom & promotional printing">
+
+                <img src="images/promotional printing 3.jpg" alt="custom & promotional printing">
+
+                <img src="images/promotional printing 4.jpg" alt="custom & promotional printing">
+
+                <img src="images/product packing 1.jpg" alt="Packaging & branding solutions Product">
+
+                <img src="images/product packing 2.jpg" alt="Packaging & branding solutions Product">
+
+                <img src="images/product packing 3.jpg" alt="Packaging & branding solutions Product">
+
+                <img src="images/product packing 4.jpg" alt="Packaging & branding solutions Product">
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Interested in our products? Contact us today.</p>
+
+        <p>We welcome both wholesale and retail customers.</p>
+
+        <a href="https://wa.me/255675391602"
+           class="whatsapp-button"
+           target="_blank">
+
+            Contact Us on WhatsApp
+
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; <span id="year"></span>
+            TITI PRINTING AND PACKAGE.
+              All Rights Reserved.
+        </p>
+
+        <P> Quality Printing. Creative Designs. Excellent Service.
+        </P>
+
+        <p>  LOCATION:Mkanyenye street,Mwanza.
+
+        </p>
+        <p>  CALL:0675391602
+
+        </p>
+        <P>Whatsapp:0675391602</P>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="Index.js"></script>
+
+</body>
+
+</html>
